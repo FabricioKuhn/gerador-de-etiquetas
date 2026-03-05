@@ -1,0 +1,10 @@
+# Arquivos do Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Pastas de IDEs (VSCode, PHPStorm, etc)
+.vscode/
+.idea/
+
+# Se no futuro você usar pacotes externos
+vendor/

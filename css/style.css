@@ -1,0 +1,114 @@
+/* Arquivo: css/style.css */
+
+body {
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 40px 20px;
+    font-family: sans-serif;
+}
+
+.cf-container {
+    background: white;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.cf-container h2 {
+    border-bottom: 3px solid #00ad9a;
+    padding-bottom: 10px;
+    color: #333;
+    margin-top: 0;
+}
+
+.f-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.f-row {
+    margin-bottom: 12px;
+}
+
+.f-row label {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.f-row input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.btn-submit {
+    background: #00ad9a;
+    color: white;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.btn-submit:hover {
+    background: #00ad9a;
+}
+
+/* --- ESTILOS ESPECÍFICOS: MODELO 2 E 3 (MÚLTIPLAS ETIQUETAS) --- */
+.cf-double-grid { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px; 
+}
+
+.box-dupla { 
+    border: 1px solid #ccc; 
+    padding: 15px; 
+    border-radius: 8px; 
+    background: #fff; 
+    border-top: 5px solid #00ad9a; 
+}
+
+.box-dupla h4 { 
+    margin: 0 0 15px 0; 
+    font-size: 14px; 
+    text-transform: uppercase; 
+    border-bottom: 1px solid #eee; 
+    padding-bottom: 8px;
+}
+
+/* --- ESTILOS ESPECÍFICOS: MODELO 3 (TRIPLO) --- */
+.cf-triple-grid { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr 1fr; 
+    gap: 15px; 
+}
+
+.box-tripla { 
+    border: 1px solid #ccc; 
+    padding: 12px; 
+    border-radius: 6px; 
+    background: #fff; 
+    border-top: 5px solid #333; 
+}
+
+.box-tripla h4 { 
+    margin: 0 0 10px 0; 
+    font-size: 14px; 
+    text-transform: uppercase; 
+    border-bottom: 1px solid #eee; 
+    padding-bottom: 8px;
+}
